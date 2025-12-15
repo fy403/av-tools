@@ -1,0 +1,112 @@
+[InstallLanguage]
+LangID=Enu
+
+[Strings]
+AppID=Elecard StreamEye Demo 4.3.160527 (x64)
+AdminRights=1
+
+[Sys.SharedFiles]
+C:\Program Files\Common Files\Elecard\LC.dll=
+
+[InstalledFeature]
+Main=
+
+[Common.CopyFiles]
+D:\Program_Installer\Elecard_streamEye\StreamEye4.exe=
+D:\Program_Installer\Elecard_streamEye\darktheme.css=
+D:\Program_Installer\Elecard_streamEye\SECore.dll=
+D:\Program_Installer\Elecard_streamEye\StreamParser.dll=
+D:\Program_Installer\Elecard_streamEye\icudt52.dll=
+D:\Program_Installer\Elecard_streamEye\icuin52.dll=
+D:\Program_Installer\Elecard_streamEye\icuuc52.dll=
+D:\Program_Installer\Elecard_streamEye\qt_cs.qm=
+D:\Program_Installer\Elecard_streamEye\qt_de.qm=
+D:\Program_Installer\Elecard_streamEye\qt_fi.qm=
+D:\Program_Installer\Elecard_streamEye\qt_hu.qm=
+D:\Program_Installer\Elecard_streamEye\qt_it.qm=
+D:\Program_Installer\Elecard_streamEye\qt_ja.qm=
+D:\Program_Installer\Elecard_streamEye\qt_ru.qm=
+D:\Program_Installer\Elecard_streamEye\qt_sk.qm=
+D:\Program_Installer\Elecard_streamEye\qt_uk.qm=
+D:\Program_Installer\Elecard_streamEye\Qt5Core.dll=
+D:\Program_Installer\Elecard_streamEye\Qt5Gui.dll=
+D:\Program_Installer\Elecard_streamEye\Qt5PrintSupport.dll=
+D:\Program_Installer\Elecard_streamEye\Qt5Svg.dll=
+D:\Program_Installer\Elecard_streamEye\Qt5Widgets.dll=
+D:\Program_Installer\Elecard_streamEye\icudt54.dll=
+D:\Program_Installer\Elecard_streamEye\icuin54.dll=
+D:\Program_Installer\Elecard_streamEye\icuuc54.dll=
+D:\Program_Installer\Elecard_streamEye\accessible\qtaccessiblewidgets.dll=
+D:\Program_Installer\Elecard_streamEye\iconengines\qsvgicon.dll=
+D:\Program_Installer\Elecard_streamEye\imageformats\qdds.dll=
+D:\Program_Installer\Elecard_streamEye\imageformats\qgif.dll=
+D:\Program_Installer\Elecard_streamEye\imageformats\qicns.dll=
+D:\Program_Installer\Elecard_streamEye\imageformats\qico.dll=
+D:\Program_Installer\Elecard_streamEye\imageformats\qjp2.dll=
+D:\Program_Installer\Elecard_streamEye\imageformats\qjpeg.dll=
+D:\Program_Installer\Elecard_streamEye\imageformats\qmng.dll=
+D:\Program_Installer\Elecard_streamEye\imageformats\qsvg.dll=
+D:\Program_Installer\Elecard_streamEye\imageformats\qtga.dll=
+D:\Program_Installer\Elecard_streamEye\imageformats\qtiff.dll=
+D:\Program_Installer\Elecard_streamEye\imageformats\qwbmp.dll=
+D:\Program_Installer\Elecard_streamEye\imageformats\qwebp.dll=
+D:\Program_Installer\Elecard_streamEye\platforms\qwindows.dll=
+D:\Program_Installer\Elecard_streamEye\printsupport\windowsprintersupport.dll=
+D:\Program_Installer\Elecard_streamEye\config.xml=
+D:\Program_Installer\Elecard_streamEye\msvcp110.dll=
+D:\Program_Installer\Elecard_streamEye\msvcr110.dll=
+D:\Program_Installer\Elecard_streamEye\msvcp120.dll=
+D:\Program_Installer\Elecard_streamEye\msvcr120.dll=
+D:\Program_Installer\Elecard_streamEye\Elecard StreamEye v.4.x UG.pdf=
+D:\Program_Installer\Elecard_streamEye\Elecard StreamEye v.4.x Release Notes.txt=
+D:\Program_Installer\Elecard_streamEye\Elecard EULAC.rtf=
+
+[Common.CreateDirs]
+D:\Program_Installer\Elecard_streamEye\accessible=
+D:\Program_Installer\Elecard_streamEye\iconengines=
+D:\Program_Installer\Elecard_streamEye\imageformats=
+D:\Program_Installer\Elecard_streamEye\platforms=
+D:\Program_Installer\Elecard_streamEye\printsupport=
+C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Elecard\Elecard StreamEye Demo (x64)=
+
+[dll.CreateDirs]
+D:\Program_Installer\Elecard_streamEye\dll=
+
+[dll.CopyFiles]
+D:\Program_Installer\Elecard_streamEye\dll\eavcdec64.dll=
+D:\Program_Installer\Elecard_streamEye\dll\eavcidx64.dll=
+D:\Program_Installer\Elecard_streamEye\dll\ehevcdec64.dll=
+D:\Program_Installer\Elecard_streamEye\dll\ehevcidx64.dll=
+D:\Program_Installer\Elecard_streamEye\dll\empeg2dec64.dll=
+D:\Program_Installer\Elecard_streamEye\dll\empeg2idx64.dll=
+D:\Program_Installer\Elecard_streamEye\dll\evpxdec64.dll=
+D:\Program_Installer\Elecard_streamEye\dll\evpxidx64.dll=
+
+[Sys.CreateDirs]
+C:\Program Files\Common Files\Elecard=
+
+[Sys.CopyFiles]
+C:\Program Files\Common Files\Elecard\LC.dll=
+
+[Sys.RegServers]
+C:\Program Files\Common Files\Elecard\LC.dll=
+
+[Common.CreateKeys]
+HKLM\Software\Elecard=
+HKLM\Software\Elecard\Packages=
+HKLM\Software\Elecard\Packages\Elecard StreamEye Demo=
+
+[Common.AddReg]
+HKLM\Software\Elecard\Packages\Elecard StreamEye Demo\'Version'=
+HKLM\Software\Elecard\Packages\Elecard StreamEye Demo\'InstallLocation'=
+HKLM\Software\Elecard\Packages\Elecard StreamEye Demo\'InstallProject'=
+HKLM\Software\Elecard\Packages\Elecard StreamEye Demo\'ProductURL'=
+HKLM\Software\Elecard\Packages\Elecard StreamEye Demo\'EvaluationPeriod'=
+HKLM\Software\Elecard\Packages\Elecard StreamEye Demo\'EULA'=
+HKLM\Software\Elecard\Packages\Elecard StreamEye Demo\'Hide'=
+
+[Common.Shortcuts]
+C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Elecard\Elecard StreamEye Demo (x64)\Elecard StreamEye Demo (x64).lnk=
+C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Elecard\Elecard StreamEye Demo (x64)\Elecard StreamEye v.4.x UG.lnk=
+C:\ProgramData\Microsoft\Windows\Start Menu\Programs\Elecard\Elecard StreamEye Demo (x64)\Uninstall Elecard StreamEye Demo.lnk=
+

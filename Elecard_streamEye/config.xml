@@ -1,0 +1,10 @@
+<?xml version="1.0"?>
+<stream version="1">
+
+	<info>
+		<header level="parameter"> 
+			<condition parameter="sei" comparison="substring"/>
+		</header>  
+	</info>
+
+</stream>
